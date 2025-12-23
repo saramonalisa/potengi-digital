@@ -30,10 +30,10 @@ Além da divulgação de vagas de estágio e jovem aprendiz, a plataforma fortal
 ## Equipe do Projeto
 
 ### **Discentes Desenvolvedores**
-* Clara Souza
-* Elayne Fernandes
-* Joice Leilhany
-* Sara
+* [Clara Souza](https://github.com/clarasouzas)
+* [Elayne Fernandes](https://github.com/elaynefernandes)
+* [Joice Leilhany](https://github.com/jleilhany)
+* [Sara Carlos](https://github.com/saramonalisa)
 
 ### **Orientadora**
 * Prof.ª Fernanda Lígia
